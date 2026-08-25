@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MotoKeyMapper</string>
+    <string name="xposed_desc">自定义摩托罗拉 pstar 左侧一键触达键：短按/长按/双击触发不同动作</string>
+</resources>
